@@ -5,11 +5,11 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,40:0F172A,100:0891B2&text=VERLAINEDN&fontColor=FFFFFF&fontSize=65&fontAlignY=35&desc=SOFTWARE%20ENGINEERING%20%7C%20AI%20%7C%20DIGITAL%20INNOVATION&descSize=15&descAlignY=57&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:081526,50:0369A1,100:00BFFF&height=220&section=header&text=VerlaineDN&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20%7C%20AI%20%7C%20Digital%20Innovation&descSize=16&descAlignY=58" width="100%" />
 
-<a href="https://github.com/VerlaineDN">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=800&height=55&lines=Engineering+Intelligent+Digital+Solutions;Full-Stack+Software+Development;AI+Agents+%26+LLM+Integration;Scalable+APIs+%26+Database+Architecture;Design.+Develop.+Deploy.+Innovate." alt="Typing animation"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Full-Stack+Software+Development;Artificial+Intelligence+%26+LLM+Integration;RESTful+APIs+%26+Database+Engineering;Building+Scalable+Digital+Solutions" alt="Developer specialties" />
+
+
 
 # Verlaine D'Aistaing Ntengang
 
